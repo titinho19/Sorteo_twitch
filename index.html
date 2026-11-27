@@ -9,7 +9,7 @@
   <meta property="og:description" content="Pega a tu comunidad, suelta la bola y deja que la suerte decida. Solo puede quedar uno." />
   <meta property="og:type" content="website" />
   <title>NIGHTSHIFT — Wrecking Ball Royale</title>
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%23ff3fa4'/%3E%3Cpath d='M20 48V16h7l14 20V16h6v32h-6L26 27v21z' fill='%23111'/%3E%3C/svg%3E" />
+  <link rel="icon" type="image/png" href="assets/titinho.png" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800;900&family=DM+Mono:wght@400;500&family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
@@ -505,7 +505,27 @@
     .outlist li::marker { color: #6f6279; }
     .empty-note { color: #766b7e; font: 8px var(--mono); padding: 14px 11px; }
 
-    .footer { display: flex; justify-content: space-between; gap: 10px; padding: 0 0 18px; color: #716879; font: 8px var(--mono); letter-spacing: .7px; text-transform: uppercase; }
+    .footer {
+      display: flex; align-items: center; justify-content: space-between; gap: 18px; flex-wrap: wrap;
+      margin-top: 4px; padding: 16px 0 22px; border-top: 1px solid rgba(255,255,255,.08);
+      color: #716879; font: 8px var(--mono); letter-spacing: .7px; text-transform: uppercase;
+    }
+    .credit { display: flex; align-items: center; gap: 10px; }
+    .credit-avatar {
+      width: 40px; height: 40px; flex: 0 0 auto; padding: 2px; border-radius: 50%;
+      background: linear-gradient(140deg, rgba(255,63,164,.65), rgba(95,243,227,.5));
+      box-shadow: 0 0 18px rgba(255,63,164,.18); transition: transform .25s;
+    }
+    .credit:hover .credit-avatar { transform: rotate(-6deg) scale(1.07); }
+    .credit-avatar img { display: block; width: 100%; height: 100%; object-fit: cover; border-radius: 50%; background: #0b0912; }
+    .credit-copy { display: flex; flex-direction: column; gap: 3px; color: #bbb0bf; font-size: 10px; letter-spacing: .3px; text-transform: none; }
+    .credit-copy b { color: var(--pink); font-weight: 600; }
+    .credit-copy small { color: #6f6579; font-size: 7px; letter-spacing: 1.3px; text-transform: uppercase; }
+    .footer-meta { display: flex; gap: 18px; flex-wrap: wrap; justify-content: flex-end; }
+    @media (max-width: 600px) {
+      .footer { flex-direction: column; align-items: flex-start; gap: 14px; }
+      .footer-meta { justify-content: flex-start; gap: 6px 14px; }
+    }
     .toast {
       position: fixed; z-index: 120; left: 50%; bottom: 22px; transform: translate(-50%,14px); opacity: 0; pointer-events: none;
       padding: 10px 14px; border: 1px solid rgba(255,255,255,.2); background: #f9f3ec; color: #1a1420;
@@ -751,8 +771,14 @@
     </section>
 
     <footer class="footer">
-      <span>NIGHTSHIFT COMMUNITY ARENA · EL AZAR SIEMPRE GANA</span>
-      <span>VICE CITY · DESPUÉS DEL ANOCHECER</span>
+      <div class="credit">
+        <span class="credit-avatar"><img src="assets/titinho.png" alt="Logo de Titinho" width="40" height="40" loading="lazy" /></span>
+        <span class="credit-copy">Hecho con amor por <b>Titinho</b><small>Nightshift · Wrecking Ball Royale</small></span>
+      </div>
+      <div class="footer-meta">
+        <span>EL AZAR SIEMPRE GANA</span>
+        <span>VICE CITY · DESPUÉS DEL ANOCHECER</span>
+      </div>
     </footer>
   </main>
   <div class="toast" id="toast" role="status" aria-live="polite"></div>

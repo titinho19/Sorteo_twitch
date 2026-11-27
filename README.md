@@ -1,5 +1,7 @@
 # NIGHTSHIFT — Wrecking Ball Royale
 
+> Hecho con amor por **Titinho**.
+
 Sorteo en directo con formato **battle royale**: pegas la lista de tu comunidad y una bola de demolición va eliminando participantes al azar dentro de una arena circular, hasta que solo queda uno. Pensado para streamers: visual, rápido de preparar y fácil de leer en pantalla.
 
 ## Cómo usarlo
@@ -43,5 +45,11 @@ Todo está en `index.html`:
 
 ## Notas
 
-- No usa imágenes externas: el skyline, la grúa, la bola y los personajes están dibujados con CSS y SVG. Solo las tipografías vienen de Google Fonts (con fuentes de sistema como respaldo).
+- No usa imágenes externas: el skyline, la grúa, la bola y los personajes están dibujados con CSS y SVG. Solo el logo de Titinho (`assets/titinho.png`) y las tipografías de Google Fonts (con fuentes de sistema como respaldo) son archivos externos.
 - No guarda datos ni requiere servidor. Todo ocurre en el navegador.
+
+## Créditos
+
+- Idea, diseño y desarrollo: **Titinho**.
+- Logo: `assets/titinho.png`, usado como avatar del pie de página y favicon.
+- Tipografías: Barlow Condensed, DM Sans y DM Mono (Google Fonts).
